@@ -32,6 +32,6 @@ public:
     }
 }
 
-//Anywhere else in the application:
+## Anywhere else in the application:
 EventPara_even_name_1 para = {_T("string"), true, 123};
 EventSender::FireEvent(_T("event_name_1"), &para);
