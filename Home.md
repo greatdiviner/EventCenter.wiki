@@ -24,7 +24,7 @@
 		{
 			if (evt == _T("event_name_1"))
 		{
-			EventPara_even_name_1 evtPara = *(EventPara_setting_onchange*)para;
+			EventPara_even_name_1 evtPara = *(EventPara_even_name_1*)para;
 			//do sth with evtPara here
 			return 0;
 		}
